@@ -1,16 +1,62 @@
-## Hi there 👋
-
 <!--
-**lovinglovey/lovinglovey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  Hey! Thanks for stopping by.
+  This profile README is the landing page for anyone who visits github.com/lovinglovey
 -->
+
+# Hi, I'm 齐天大圣 👋
+
+**C# / .NET 后端工程师** — 我喜欢把复杂的业务问题，翻译成干净、可测试、可以长期演进的代码。
+
+> 写了十几年 C#，至今最享受的事情依然是：把一团乱麻梳理成清晰的抽象，然后看着它跑得又快又稳。
+
+---
+
+## 🔭 正在做
+
+- 打磨 **Idiomatic C#** 编码习惯 —— 让意图显式表达，让隐式行为降到最少
+- 探索 .NET 10 在高性能服务端的可能性
+- 把工作中沉淀的通用能力，抽取成可复用的 .NET 组件
+
+## 💻 技术栈
+
+**语言与框架**
+`C#` `.NET` `.NET 8 / 9 / 10` `ASP.NET Core` `Entity Framework Core` `MAUI`
+
+**数据与存储**
+`SQL Server` `PostgreSQL` `Redis` `MongoDB` `Elasticsearch`
+
+**工程与运维**
+`Docker` `Kubernetes` `CI/CD` `GitHub Actions` `Nginx` `Linux` `Prometheus` `Grafana`
+
+**架构方法**
+`Clean Architecture` `DDD` `CQRS` `Event-Driven` `Microservices` `API Gateway`
+
+## 🏗️ 我相信的工程原则
+
+| 原则 | 说明 |
+|---|---|
+| **显式优于隐式** | 类型、命名、依赖注入都要能读出来，而不是靠约定猜 |
+| **可测试性是设计出来的** | 不是事后补的测试，是架构选择的结果 |
+| **YAGNI** | 不为不存在的需求写代码，但为必然的变化留好接口 |
+| **演进式架构** | 允许重构，但不允许不可逆的糟糕决策 |
+| **小步提交，持续集成** | 保持主干永远可发布 |
+
+## 📈 我关注的技术主题
+
+`Clean Architecture` `DDD` `Source Generators` `Async/Await` `Performance Tuning` `Distributed Systems` `DDD Tactical Patterns` `Dependency Injection` `Specification Pattern`
+
+## 📫 找到我
+
+- 💼 邮箱：[lovinglovey@hotmail.com](mailto:lovinglovey@hotmail.com)
+- 💬 欢迎交流 C# / .NET 架构、工程实践，或者任何有意思的技术问题
+
+## 🕊️ 一句自我提醒
+
+```csharp
+// 写代码之前，先问一句：
+// 这个抽象，是在解决真实存在的问题，还是在解决我想象中的问题？
+```
+
+---
+
+如果这些内容对你有帮助，欢迎给下面的仓库点个 ⭐ Star —— 那是我持续输出的动力。
