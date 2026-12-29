@@ -78,6 +78,7 @@ Guard.GreaterThan(rate, 0m);
 ## 📫 找到我
 
 - 💼 邮箱：[lovinglovey@hotmail.com](mailto:lovinglovey@hotmail.com)
+- 🌐 个人站点：[https://lovinglovey.github.io/lovinglovey/](https://lovinglovey.github.io/lovinglovey/)
 - 💬 欢迎交流 C# / .NET 架构、工程实践，或者任何有意思的技术问题
 
 ## 🕊️ 一句自我提醒
