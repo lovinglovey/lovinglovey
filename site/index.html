@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>齐天大圣 · C# / .NET 后端工程师</title>
+  <meta name="description" content="C# / .NET 后端工程师。热爱 Idiomatic C# 与整洁架构，主导过企业级 SaaS 平台的架构设计与性能优化。">
+  <meta name="author" content="lovinglovey">
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/54012215?v=4">
+  <style>
+    :root {
+      --bg: #0d1117;
+      --bg-soft: #161b22;
+      --border: #30363d;
+      --fg: #e6edf3;
+      --fg-dim: #8b949e;
+      --accent: #58a6ff;
+      --accent-2: #3fb950;
+      --mono: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--sans);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      padding: 72px 0 40px;
+      border-bottom: 1px solid var(--border);
+    }
+    .avatar {
+      width: 96px; height: 96px; border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+    }
+    h1 { font-size: 2rem; margin: 20px 0 6px; letter-spacing: 0; }
+    h1 .tech { color: var(--accent); font-weight: 600; }
+    .role { color: var(--fg-dim); font-size: 1.05rem; margin-bottom: 20px; }
+    .lead { max-width: 62ch; color: var(--fg); }
+
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 18px; border-radius: 6px;
+      border: 1px solid var(--border); background: var(--bg-soft);
+      color: var(--fg); text-decoration: none; font-size: .92rem;
+      transition: border-color .15s, background .15s, transform .15s;
+    }
+    .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #04121f; font-weight: 600; }
+    .btn.primary:hover { background: #79c0ff; }
+
+    section { padding: 44px 0; border-bottom: 1px solid var(--border); }
+    h2 {
+      font-size: 1.15rem; text-transform: uppercase; letter-spacing: .08em;
+      color: var(--fg-dim); margin-bottom: 22px; font-weight: 600;
+    }
+
+    .stack { display: grid; gap: 18px; }
+    .stack-group { display: grid; grid-template-columns: 130px 1fr; gap: 16px; align-items: start; }
+    .stack-label { color: var(--fg-dim); font-size: .88rem; padding-top: 5px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      font-family: var(--mono); font-size: .82rem;
+      padding: 4px 10px; border-radius: 5px;
+      border: 1px solid var(--border); background: var(--bg-soft);
+      color: var(--accent);
+    }
+
+    .project {
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 22px 24px; background: var(--bg-soft);
+    }
+    .project h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .project h3 a { color: var(--fg); text-decoration: none; }
+    .project h3 a:hover { color: var(--accent); }
+    .project .desc { color: var(--fg-dim); margin-bottom: 14px; font-size: .94rem; }
+    pre {
+      font-family: var(--mono); font-size: .84rem; line-height: 1.6;
+      background: var(--bg); border: 1px solid var(--border); border-radius: 6px;
+      padding: 14px 16px; overflow-x: auto; color: var(--fg);
+    }
+    code { font-family: var(--mono); }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+
+    table { width: 100%; border-collapse: collapse; font-size: .93rem; }
+    th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--fg-dim); font-weight: 600; width: 170px; }
+    td { color: var(--fg); }
+
+    footer { padding: 36px 0 56px; color: var(--fg-dim); font-size: .87rem; }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 640px) {
+      header { padding: 48px 0 32px; }
+      .stack-group { grid-template-columns: 1fr; gap: 8px; }
+      .stack-label { padding-top: 0; }
+      h1 { font-size: 1.6rem; }
+      th { width: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/54012215?v=4" alt="齐天大圣">
+      <h1>齐天大圣 <span class="tech">· C# / .NET</span></h1>
+      <p class="role">后端工程师 · 整洁架构与分布式系统实践</p>
+      <p class="lead">
+        写了十几年 C#，至今最享受的事情依然是：把一团乱麻梳理成清晰的抽象，
+        然后看着它跑得又快又稳。
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/lovinglovey/SharpGuard">查看 SharpGuard</a>
+        <a class="btn" href="https://github.com/lovinglovey">GitHub 主页</a>
+        <a class="btn" href="mailto:lovinglovey@hotmail.com">发邮件</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>技术栈</h2>
+      <div class="stack">
+        <div class="stack-group">
+          <div class="stack-label">语言与框架</div>
+          <div class="tags">
+            <span class="tag">C#</span><span class="tag">.NET</span>
+            <span class="tag">.NET 8 / 9 / 10</span><span class="tag">ASP.NET Core</span>
+            <span class="tag">EF Core</span><span class="tag">MAUI</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <div class="stack-label">数据与存储</div>
+          <div class="tags">
+            <span class="tag">SQL Server</span><span class="tag">PostgreSQL</span>
+            <span class="tag">Redis</span><span class="tag">MongoDB</span><span class="tag">Elasticsearch</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <div class="stack-label">工程与运维</div>
+          <div class="tags">
+            <span class="tag">Docker</span><span class="tag">Kubernetes</span>
+            <span class="tag">CI/CD</span><span class="tag">GitHub Actions</span>
+            <span class="tag">Nginx</span><span class="tag">Linux</span>
+            <span class="tag">Prometheus</span><span class="tag">Grafana</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <div class="stack-label">架构方法</div>
+          <div class="tags">
+            <span class="tag">Clean Architecture</span><span class="tag">DDD</span>
+            <span class="tag">CQRS</span><span class="tag">Event-Driven</span>
+            <span class="tag">Microservices</span><span class="tag">API Gateway</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>开源项目</h2>
+      <div class="project">
+        <h3><a href="https://github.com/lovinglovey/SharpGuard">SharpGuard</a></h3>
+        <p class="desc">
+          Idiomatic C# primitives for results, errors and guard clauses.
+          零依赖、nullable 启用、全量测试覆盖，CI 在 .NET 8 / 9 / 10 上全绿。
+        </p>
+        <pre><code>using SharpGuard;
+
+// 期望内的失败用 Result 表达，而不是抛异常
+Result&lt;Order&gt; result = await _service.GetAsync(id, ct);
+
+if (result.IsFailure)
+{
+    logger.LogWarning("Lookup failed: {Code}", result.Error!.Code);
+    return;
+}
+
+// 边界处参数校验，参数名自动捕获
+Guard.NotNull(order);
+Guard.GreaterThan(rate, 0m);</code></pre>
+        <div class="links">
+          <a class="btn" href="https://github.com/lovinglovey/SharpGuard">源码与文档</a>
+          <a class="btn" href="https://github.com/lovinglovey/SharpGuard/actions/workflows/ci.yml">CI 状态</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>工程原则</h2>
+      <table>
+        <tbody>
+          <tr><th>显式优于隐式</th><td>类型、命名、依赖注入都要能读出来，而不是靠约定猜</td></tr>
+          <tr><th>可测试性是设计出来的</th><td>不是事后补的测试，是架构选择的结果</td></tr>
+          <tr><th>YAGNI</th><td>不为不存在的需求写代码，但为必然的变化留好接口</td></tr>
+          <tr><th>演进式架构</th><td>允许重构，但不允许不可逆的糟糕决策</td></tr>
+          <tr><th>小步提交，持续集成</th><td>保持主干永远可发布</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>联系</h2>
+      <table>
+        <tbody>
+          <tr><th>邮箱</th><td><a href="mailto:lovinglovey@hotmail.com" style="color:var(--accent)">lovinglovey@hotmail.com</a></td></tr>
+          <tr><th>GitHub</th><td><a href="https://github.com/lovinglovey" style="color:var(--accent)">github.com/lovinglovey</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      © 2026 齐天大圣 · Built with GitHub Pages
+    </div>
+  </footer>
+</body>
+</html>
