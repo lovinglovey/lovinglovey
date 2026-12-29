@@ -31,6 +31,36 @@
 **架构方法**
 `Clean Architecture` `DDD` `CQRS` `Event-Driven` `Microservices` `API Gateway`
 
+## 📦 我的开源项目
+
+### [SharpGuard](https://github.com/lovinglovey/SharpGuard)
+
+> Idiomatic C# primitives for results, errors and guard clauses.
+
+零依赖、nullable 启用、全量测试覆盖的 .NET 基础组件库。提供 `Result<T>` 模式、
+结构化 `Error` 与带参数名捕获的 `Guard` 守卫子句。
+
+```csharp
+using SharpGuard;
+
+// 期望内的失败用 Result 表达，而不是抛异常
+Result<Order> result = await _service.GetAsync(id, ct);
+
+if (result.IsFailure)
+{
+    logger.LogWarning("Lookup failed: {Code}", result.Error!.Code);
+    return;
+}
+
+// 边界处参数校验，参数名自动捕获
+Guard.NotNull(order);
+Guard.GreaterThan(rate, 0m);
+```
+
+`[NuGet](https://www.nuget.org/packages/SharpGuard)` · [源码与文档](https://github.com/lovinglovey/SharpGuard)
+
+---
+
 ## 🏗️ 我相信的工程原则
 
 | 原则 | 说明 |
@@ -43,7 +73,7 @@
 
 ## 📈 我关注的技术主题
 
-`Clean Architecture` `DDD` `Source Generators` `Async/Await` `Performance Tuning` `Distributed Systems` `DDD Tactical Patterns` `Dependency Injection` `Specification Pattern`
+`Clean Architecture` `DDD` `Source Generators` `Async/Await` `Performance Tuning` `Distributed Systems` `Dependency Injection` `Specification Pattern`
 
 ## 📫 找到我
 
@@ -59,4 +89,4 @@
 
 ---
 
-如果这些内容对你有帮助，欢迎给下面的仓库点个 ⭐ Star —— 那是我持续输出的动力。
+如果 [SharpGuard](https://github.com/lovinglovey/SharpGuard) 对你有帮助，欢迎给个 ⭐ Star —— 那是我持续输出的动力。
