@@ -59,6 +59,21 @@ Guard.GreaterThan(rate, 0m);
 
 `[NuGet](https://www.nuget.org/packages/SharpGuard)` · [源码与文档](https://github.com/lovinglovey/SharpGuard)
 
+### [CompanyName.CleanArchTemplate](https://github.com/lovinglovey/CompanyName.CleanArchTemplate)
+
+> A `dotnet new` template for production-ready .NET solutions: Clean Architecture + DDD.
+
+生成一个依赖方向正确的企业级解决方案骨架：领域层零框架依赖、仓储接口由领域定义、
+聚合根自己守住业务不变量、Application 层只放用例。生成即带 14 个通过的测试。
+
+```bash
+dotnet new install CompanyName.CleanArchTemplate
+dotnet new cleanarch -n Acme.Sales
+cd Acme.Sales && dotnet test
+```
+
+`[源码与文档](https://github.com/lovinglovey/CompanyName.CleanArchTemplate)` · CI 在 .NET 8 / 9 上验证「安装 → 生成 → 编译 → 测试」全链路
+
 ---
 
 ## 🏗️ 我相信的工程原则
