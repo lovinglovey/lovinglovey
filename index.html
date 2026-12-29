@@ -113,12 +113,12 @@
       <h1>齐天大圣 <span class="tech">· C# / .NET</span></h1>
       <p class="role">后端工程师 · 整洁架构与分布式系统实践</p>
       <p class="lead">
-        写了十几年 C#，至今最享受的事情依然是：把一团乱麻梳理成清晰的抽象，
-        然后看着它跑得又快又稳。
+        最享受的事情是：把一团乱麻梳理成清晰的抽象，然后看着它跑得又快又稳。
       </p>
       <div class="cta">
         <a class="btn primary" href="https://github.com/lovinglovey/SharpGuard">查看 SharpGuard</a>
         <a class="btn" href="https://github.com/lovinglovey">GitHub 主页</a>
+        <a class="btn" href="https://gist.github.com/lovinglovey">Gist</a>
         <a class="btn" href="mailto:lovinglovey@hotmail.com">发邮件</a>
       </div>
     </div>
@@ -205,6 +205,47 @@ cd Acme.Sales &amp;&amp; dotnet test</code></pre>
         <div class="links">
           <a class="btn" href="https://github.com/lovinglovey/CompanyName.CleanArchTemplate">源码与文档</a>
           <a class="btn" href="https://github.com/lovinglovey/CompanyName.CleanArchTemplate/actions/workflows/ci.yml">CI 状态</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>代码片段</h2>
+      <div class="project">
+        <h3><a href="https://gist.github.com/lovinglovey/1f9ab874a71ae37d9bbe913372074246">C# 异步编程最佳实践</a></h3>
+        <p class="desc">
+          CancellationToken 超时处理、链式取消、AsyncLazy 惰性异步初始化。
+        </p>
+        <pre><code>using var timeoutCts = new CancellationTokenSource(timeout);
+using var linkedCts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken, timeoutCts.Token);
+
+try
+{
+    return await work(linkedCts.Token).ConfigureAwait(false);
+}
+catch (OperationCanceledException) when (timeoutCts.IsCancellationRequested &amp;&amp; !cancellationToken.IsCancellationRequested)
+{
+    throw new TimeoutException($"操作超过 {timeout.TotalSeconds:F1} 秒未完成。");
+}</code></pre>
+        <div class="links">
+          <a class="btn" href="https://gist.github.com/lovinglovey/1f9ab874a71ae37d9bbe913372074246">查看 Gist</a>
+        </div>
+      </div>
+
+      <div class="project" style="margin-top:16px">
+        <h3><a href="https://gist.github.com/lovinglovey/9605335e571cf431b70e5334e26fb993">C# 异步流 IAsyncEnumerable 实战</a></h3>
+        <p class="desc">
+          分批读取、并发受限并行处理、带背压的管道式消费。
+        </p>
+        <pre><code>await foreach (var batch in BatchAsync(source, maxConcurrency, ct))
+{
+    var tasks = batch.Select(item =&gt; handler(item, ct)).ToArray();
+    results.AddRange(await Task.WhenAll(tasks));
+}</code></pre>
+        <div class="links">
+          <a class="btn" href="https://gist.github.com/lovinglovey/9605335e571cf431b70e5334e26fb993">查看 Gist</a>
         </div>
       </div>
     </div>
