@@ -76,6 +76,13 @@ cd Acme.Sales && dotnet test
 
 ---
 
+## ✂️ 代码片段（Gist）
+
+- [C# 异步编程最佳实践](https://gist.github.com/lovinglovey/1f9ab874a71ae37d9bbe913372074246) —— CancellationToken 超时处理、链式取消、AsyncLazy 惰性异步初始化
+- [C# 异步流 IAsyncEnumerable 实战](https://gist.github.com/lovinglovey/9605335e571cf431b70e5334e26fb993) —— 分批读取、并发受限并行处理、带背压的管道式消费
+
+---
+
 ## 🏗️ 我相信的工程原则
 
 | 原则 | 说明 |
@@ -95,6 +102,7 @@ cd Acme.Sales && dotnet test
 - 💼 邮箱：[lovinglovey@hotmail.com](mailto:lovinglovey@hotmail.com)
 - 🌐 个人站点：[https://lovinglovey.github.io/lovinglovey/](https://lovinglovey.github.io/lovinglovey/)
 - 💬 欢迎交流 C# / .NET 架构、工程实践，或者任何有意思的技术问题
+- ✂️ 代码片段：[gist.github.com/lovinglovey](https://gist.github.com/lovinglovey)
 
 ## 🕊️ 一句自我提醒
 
